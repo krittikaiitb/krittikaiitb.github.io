@@ -8,6 +8,7 @@ interface ResourceProps{
 }
 
 var resources:ResourceProps[] = [
+    {name: "KSP 7.0", img: `/img/ksp/lpt.png`, link:`/ksp/7.0`},
     {name: "KSP 6.0", img: `/img/ksp/geodesics.png`, link:`/ksp/6.0`},
     {name: "KSP 5.0", img: `/img/ksp/agn.png`, link:`/ksp/5.0`},
     {name: "KSP 4.0", img: `/img/ksp/grb.png`, link:`/ksp/4.0`},
